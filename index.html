@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="MedJay — Brazilian Rocket League video editor. Explore selected edits and team collaborations.">
+<title>MedJay — Editing Portfolio</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/hero.webp" as="image">
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<noscript><style>.loader{display:none!important}</style></noscript><div class="loader" aria-hidden="true"><div class="loader__logo">MEDJAY<span>.</span></div><div class="loader__line"></div></div>
+<header class="header" id="home">
+  <div class="nav-shell">
+    <a href="#home" class="wordmark" aria-label="MedJay home">MEDJAY<span></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+    <nav id="site-nav" aria-label="Main navigation">
+      <a href="#home" class="nav-link current">Home</a><a href="#about" class="nav-link">About</a><a href="#work" class="nav-link">Works</a><a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <a class="header-cta" href="#contact"><span class="status-dot"></span> Let's work</a>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-art" aria-hidden="true">
+      <video class="hero-video" id="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/gameplay-poster.webp" tabindex="-1" aria-hidden="true">
+        <source src="assets/gameplay.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="hero-grain" aria-hidden="true"></div>
+    <div class="hero-content container">
+      <div class="hero-intro">
+        <p class="eyebrow"><span></span> Independent video editor</p>
+        <h1 id="hero-title" class="hero-logo">MEDJAY<span>.</span></h1>
+        <div class="hero-underline" aria-hidden="true"></div>
+        <p class="hero-lead">Turning gameplay into<br>cinematic experiences.</p>
+        <p class="hero-description">Rocket League edits, creative visuals and collaborations.</p>
+        <div class="hero-actions">
+          <a href="#work" class="button primary"><span class="mini-play"></span> Explore my work</a>
+          <a href="#about" class="button secondary">About me</a>
+        </div>
+      </div>
+      <div class="hero-foot"><span>BASED IN BRAZIL</span><button type="button" class="background-toggle" id="background-toggle" aria-label="Pause background video" hidden><span class="pause-symbol" aria-hidden="true"></span><span id="background-toggle-label">Pause background</span></button><span>EDITING SINCE 2025</span></div>
+    </div>
+  </section>
+  <section class="section about container" id="about">
+    <div class="about-layout reveal">
+      <div>
+        <p class="eyebrow"><span></span> About me</p>
+        <h2>Behind<br> the <em>edits.</em></h2>
+      </div>
+      <div class="about-text">
+        <p>Hey! I'm MedJay, a Brazilian video editor specializing in Rocket League edits. I've been editing since 2025, constantly developing my skills and exploring new creative possibilities.</p>
+        <p>My goal is to turn gameplay into engaging visual experiences while building connections within the editing community.</p>
+        <div class="about-meta"><div><strong>2025</strong><span>Editing since</span></div><div><strong>Brazil</strong><span>Based in</span></div><div><strong>Rocket League</strong><span>Creative focus</span></div></div>
+      </div>
+    </div>
+    <div class="specializations reveal">
+      <div class="section-head compact"><h3>Specializations<span>.</span></h3><p>Creative editing for gameplay and team projects.</p></div>
+      <div class="skills-list">
+        <div><span class="skill-mark">✦</span> Rocket League Montages</div>
+        <div><span class="skill-mark">✦</span> Cinematic Editing</div>
+        <div><span class="skill-mark">✦</span> Velocity &amp; Time Remapping</div>
+        <div><span class="skill-mark">✦</span> Visual Effects (VFX)</div>
+        <div><span class="skill-mark">✦</span> Color Grading</div>
+        <div><span class="skill-mark">✦</span> Sound Design</div>
+        <div><span class="skill-mark">✦</span> Video Enhancement</div>
+        <div><span class="skill-mark">✦</span> Motion Graphics &amp; 3D</div>
+      </div>
+    </div>
+  </section>
+  <section class="tool-section">
+    <div class="container reveal">
+      <div class="section-head"><div><p class="eyebrow"><span></span> Workflow</p><h2>My toolkit<span>.</span></h2></div><p>The tools behind my creative process.</p></div>
+      <div class="tools-grid">
+        <div class="tool"><span class="app-icon adobe after">Ae</span><div><strong>After Effects</strong><small>Visual effects &amp; motion</small></div></div>
+        <div class="tool"><span class="app-icon adobe premiere">Pr</span><div><strong>Premiere Pro</strong><small>Video editing</small></div></div>
+        <div class="tool"><span class="app-icon adobe audio">Au</span><div><strong>Audition</strong><small>Audio editing</small></div></div>
+        <div class="tool"><span class="app-icon adobe media">Me</span><div><strong>Media Encoder</strong><small>Rendering &amp; export</small></div></div>
+        <div class="tool"><span class="app-icon topaz">T<span>◈</span></span><div><strong>Topaz Video AI</strong><small>Video enhancement</small></div></div>
+        <div class="tool"><span class="app-icon blender"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M29.8 12.1 15.5 3.6l-3.7 4.5 9.5 6.5-15.8.2-2.3 5.8 12.6.1-9.4 7.2 3.8 5 8.4-6.1c1 8.8 10 13.1 17.1 10.4 7.1-2.7 8.9-11 .8-15.5l-6.7-3.6" fill="#f39834"/><ellipse cx="30" cy="28" rx="10" ry="7.7" fill="#f8f8f8"/><ellipse cx="30" cy="28" rx="6" ry="4.6" fill="#2878a7"/></svg></span><div><strong>Blender</strong><small>3D graphics</small></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="section container works" id="work">
+    <div class="section-head reveal"><div><p class="eyebrow"><span></span> Selected work</p><h2>Spotlight<span>.</span></h2></div><p>My favorite Rocket League projects.</p></div>
+    <article class="featured-work reveal">
+      <div class="video-poster hurricane" data-video="7722912221101051157" data-title="Flower in a Hurricane" data-link="https://www.tiktok.com/@medjay.rl/video/7722912221101051157">
+        <div class="poster-art" aria-hidden="true"><div class="ring ring-1"></div><div class="ring ring-2"></div><div class="ring ring-3"></div><span class="poster-watermark">MJ</span></div>
+        <button class="play-button" aria-label="Play Flower in a Hurricane"><span class="play-triangle"></span></button>
+        <span class="poster-label">PLAY EDIT</span>
+      </div>
+      <div class="work-info">
+        <span class="best-label"><span class="status-dot"></span> Personal favorite</span>
+        
+        <h3>Flower in<br> a Hurricane<span>.</span></h3>
+        <p>My best project so far — a personal Rocket League edit.</p>
+        <div class="work-actions"><button class="text-play" data-play="7722912221101051157"><span class="mini-play"></span> Watch edit</button><a href="https://vt.tiktok.com/ZStNYLdvb/" target="_blank" rel="noopener noreferrer" class="text-link">View on TikTok</a></div>
+      </div>
+    </article>
+    <article class="side-work reveal">
+      <div class="video-poster superpowers" data-video="7640497630824697108" data-title="Superpowers" data-link="https://www.tiktok.com/@medjay.rl/video/7640497630824697108">
+        <div class="poster-art" aria-hidden="true"><span class="slashes"></span><span class="poster-watermark">MJ</span></div>
+        <button class="play-button" aria-label="Play Superpowers"><span class="play-triangle"></span></button>
+        <span class="poster-label">PLAY EDIT</span>
+      </div>
+      <div class="work-info"><h3>Superpowers<span>.</span></h3><p>A selected Rocket League project.</p>
+        <div class="work-actions"><button class="text-play" data-play="7640497630824697108"><span class="mini-play"></span> Watch edit</button><a href="https://vt.tiktok.com/ZStNFtocA/" class="text-link" target="_blank" rel="noopener noreferrer">View on TikTok</a></div>
+      </div>
+    </article>
+    <p class="poster-note">Project covers are graphic illustrations. Play each edit to see the original video.</p>
+    <div class="collaboration reveal">
+      <div class="section-head compact"><div><p class="eyebrow"><span></span> Featured projects</p><h2>Collaborations<span>.</span></h2></div><p>Creative work with teams and the community.</p></div>
+      <article class="collab-card">
+        <div class="video-poster lunar" data-video="7723674418420911366" data-title="MedJay × Fúria Lunar" data-link="https://www.tiktok.com/@furialunar_rl/video/7723674418420911366">
+          <div class="poster-art" aria-hidden="true"><div class="moon"></div><span class="poster-watermark">MJ × FL</span></div>
+          <button class="play-button" aria-label="Play Fúria Lunar team edit"><span class="play-triangle"></span></button><span class="poster-label">PLAY EDIT</span>
+        </div>
+        <div class="work-info"><p class="work-kicker">TEAM EDIT</p><h3>MedJay <em>×</em><br> Fúria Lunar<span>.</span></h3><p>Featured collaboration with Fúria Lunar.</p>
+          <div class="work-actions"><button class="text-play" data-play="7723674418420911366"><span class="mini-play"></span> Watch edit</button><a href="https://vt.tiktok.com/ZStNYjdkF/" target="_blank" rel="noopener noreferrer" class="text-link">View on TikTok</a></div>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="contact" id="contact">
+    <div class="container contact-layout reveal">
+      <div><p class="eyebrow"><span></span> Let's work together</p><h2>Let's create<br>something<span>.</span></h2><p>Open to new projects, team edits and collaborations. Reach out on TikTok or Discord.</p></div>
+      <div class="profiles">
+        <a class="profile" href="https://www.tiktok.com/@medjay.rl" target="_blank" rel="noopener noreferrer"><span class="profile-icon">♪</span><span><strong>TikTok</strong><small>@medjay.rl</small></span><span class="profile-action">Visit profile</span></a>
+        <button class="profile" id="copy-discord"><span class="profile-icon discord-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.7 5.3a18.1 18.1 0 0 0-4.5-1.4l-.5 1a16 16 0 0 0-5.4 0l-.5-1a18.3 18.3 0 0 0-4.5 1.4C1.4 9.5.6 13.6 1 17.7a18.3 18.3 0 0 0 5.5 2.8l1.1-1.8-1.7-.8.4-.3a12.8 12.8 0 0 0 11.5 0l.4.3-1.7.8 1.1 1.8a18 18 0 0 0 5.5-2.8c.5-4.7-.8-8.8-3.4-12.4ZM8.3 15.5c-1 0-1.8-1-1.8-2.1 0-1.1.8-2 1.8-2s1.8.9 1.8 2-.8 2.1-1.8 2.1Zm7.4 0c-1 0-1.8-1-1.8-2.1 0-1.1.8-2 1.8-2s1.8.9 1.8 2-.8 2.1-1.8 2.1Z"/></svg></span><span><strong>Discord</strong><small>art7.exe</small></span><span class="profile-action" id="copy-text">Copy username</span></button>
+        <p class="copy-status" id="copy-status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="container"><a class="wordmark" href="#home">MEDJAY<span></span></a><span>© 2026 MedJay. Editing Portfolio.</span><a href="#home">Back to top</a></div></footer>
+<dialog id="player-dialog" class="player-dialog" aria-labelledby="player-title">
+  <div class="dialog-header"><h2 id="player-title"></h2><button id="close-player" aria-label="Close video">×</button></div>
+  <div class="player-shell" id="player-shell"></div>
+  <div class="player-fallback"><p>If the player is unavailable, watch the original edit on TikTok.</p><a id="player-external" class="button secondary" href="#" target="_blank" rel="noopener noreferrer">Open in TikTok</a></div>
+</dialog>
+</body>
+</html>
